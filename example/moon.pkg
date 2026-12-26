@@ -1,0 +1,5 @@
+import {
+  "pointqaq21-creator/csvcheck",
+}
+
+pkgtype(kind: "executable")
